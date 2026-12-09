@@ -8,6 +8,12 @@ Python · Java · C# · PostgreSQL · FastAPI · Spring Boot · ASP.NET Core
 
 Based in Tashkent, Uzbekistan. Interested in backend engineering, collaborative projects and future opportunities in South Korea, subject to work authorization.
 
+## Portfolio website (source preview)
+
+[English HTML](portfolio/index.html) · [한국어 HTML](portfolio/ko.html) · [Local preview instructions](portfolio/README.md)
+
+A static bilingual portfolio is included in this branch. Download the files and open the HTML locally; this is not a live deployment.
+
 ## Start here
 
 | Project | Engineering focus | Evidence |
